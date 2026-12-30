@@ -4,9 +4,9 @@ Windows on ARM touch input drivers for SM8650-AB devices.
 
 ## Redmi K80 · zorn
 
-The FT3683 uses the K80 panel wiring and coordinate map. `bash build.sh` runs the contact, GPIO transfer and HID tests before compiling the ZT42 KMDF/VHF driver. `touch/native` contains ztouch.sys after the build, its INF source and the ZRN0042 ACPI fragment. See `touch/power41.inc` for the pre-OS setup template.
+The FT3683 uses the K80 panel wiring and coordinate map. `bash build.sh` runs the contact, GPIO transfer and HID tests before compiling the ZT42 KMDF/VHF driver. `driver` contains ztouch.sys after the build, its INF source and the ZRN0042 ACPI fragment. See `firmware/power.inc` for the pre-OS setup template.
 
-`bash build.sh --legacy` also builds the previous user-space injection path. Do not run that path alongside the native driver.
+The driver uses a per-device SPI context. The separate pre-OS transfer helper in `firmware/` runs before KMDF is available.
 
 ## Overview
 

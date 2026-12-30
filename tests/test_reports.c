@@ -1,5 +1,5 @@
-#include "reports.h"
-#include "map.h"
+#include "../include/reports.h"
+#include "../include/map.h"
 #include <assert.h>
 #include <string.h>
 static unsigned char rx[93];

@@ -2,8 +2,8 @@
 #define WDF_TYPE_DEFAULT_SECTION_NAME ".rdata"
 #include <wdf.h>
 #include <vhf.h>
-#include "../reports.h"
-#include "../map.h"
+#include "../include/reports.h"
+#include "../include/map.h"
 // Parallel report: ten tip/id/X/Y records, scan time in 100us, record count.
 #define CONTACT 0x05,13,0x09,0x22,0xa1,2,0x09,0x42,0x15,0,0x25,1,0x75,1,0x95,1,0x81,2, \
  0x75,7,0x81,3,0x09,0x51,0x25,9,0x75,8,0x81,2,0x05,1,0x09,0x30,0x75,16, \

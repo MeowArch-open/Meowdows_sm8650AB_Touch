@@ -1,7 +1,7 @@
 #include <assert.h>
 #include <string.h>
-#include "fts.h"
-#include "map.h"
+#include "../include/fts.h"
+#include "../include/map.h"
 static unsigned char tx[10],rx[10];
 static unsigned bits,active,clocked,mosi,mode,writes,corrupt;
 static void pin(unsigned n,unsigned v){
@@ -35,7 +35,7 @@ static unsigned get(unsigned n){
 #define ZT_GET get
 #define ZT_SET pin
 #define ZT_US(t) ((void)(t))
-#include "bus.h"
+#include "../firmware/bus.h"
 int main(void){
     unsigned t[3]={0};
     corrupt=1;mode=0x41;

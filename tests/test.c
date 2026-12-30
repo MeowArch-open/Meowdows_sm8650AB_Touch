@@ -1,6 +1,6 @@
 #include <assert.h>
 #include <string.h>
-#include "fts.h"
+#include "../include/fts.h"
 int main(void) {
     unsigned char r[93]={0};
     ZornContact points[10];
