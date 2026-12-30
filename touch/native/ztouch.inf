@@ -1,0 +1,42 @@
+[Version]
+Signature="$Windows NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%Vendor%
+DriverVer=12/17/2026,1.0.0.42
+CatalogFile=ztouch.cat
+PnpLockdown=1
+
+[Manufacturer]
+%Vendor%=Models,NTarm64.10.0...26100
+[Models.NTarm64.10.0...26100]
+%Name%=Install,ACPI\ZRN0042
+[SourceDisksNames]
+1=%Name%
+[SourceDisksFiles]
+ztouch.sys=1
+[DestinationDirs]
+Files=13
+[Install.NT]
+CopyFiles=Files
+[Files]
+ztouch.sys
+[Install.NT.HW]
+AddReg=Filters
+[Filters]
+HKR,,"LowerFilters",0x00010008,"vhf"
+[Install.NT.Services]
+AddService=ZornTouch42,0x2,Service
+[Service]
+DisplayName=%Name%
+ServiceType=1
+StartType=3
+ErrorControl=1
+ServiceBinary=%13%\ztouch.sys
+[Install.NT.Wdf]
+KmdfService=ZornTouch42,Wdf
+[Wdf]
+KmdfLibraryVersion=1.15
+[Strings]
+Vendor="Zorn Lab"
+Name="Zorn FT3683 Touchscreen"
